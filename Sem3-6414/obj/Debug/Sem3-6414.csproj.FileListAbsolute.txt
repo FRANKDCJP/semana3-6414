@@ -1,0 +1,8 @@
+C:\Users\UCLAB800\Desktop\Sem3-6414\Sem3-6414\bin\Debug\Sem3-6414.exe.config
+C:\Users\UCLAB800\Desktop\Sem3-6414\Sem3-6414\bin\Debug\Sem3-6414.exe
+C:\Users\UCLAB800\Desktop\Sem3-6414\Sem3-6414\bin\Debug\Sem3-6414.pdb
+C:\Users\UCLAB800\Desktop\Sem3-6414\Sem3-6414\obj\Debug\Sem3-6414.csproj.AssemblyReference.cache
+C:\Users\UCLAB800\Desktop\Sem3-6414\Sem3-6414\obj\Debug\Sem3-6414.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB800\Desktop\Sem3-6414\Sem3-6414\obj\Debug\Sem3-6414.exe
+C:\Users\UCLAB800\Desktop\Sem3-6414\Sem3-6414\obj\Debug\Sem3-6414.pdb
+C:\Users\UCLAB800\Desktop\Sem3-6414\Sem3-6414\obj\Debug\Sem3-6414.exe.config
